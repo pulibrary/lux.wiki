@@ -18,10 +18,14 @@ _Note: We recommend importing this directory (and any other sets) into [IconJar]
 7. When you've done this, select all the PUL-icons and click "Generate Font" at the bottom of the screen, and click Preferences at the top. Make sure your preference screen looks like this:
  
 8. Click "Download".
+8. You will then want to go back to your pul-icons and download the json file. Replace the json file in the [Google Drive folder](https://drive.google.com/drive/folders/0B7lJwwFLye5XaTNzdFAwRTEyNlk) with your updated version.
 8. If you're project is a Rails app, replace the files in `app/assets/fonts/icons` with the files in the `icomoon/fonts` directory found in the zip file you just downloaded.
 9. Then, you should also see `icons.scss` and `variables.scss`. Overwrite the files in `/app/assets/stylesheets/icons/` with these new ones.
-10. You should be able to now use these icons in your HTML like this example of the `file-pdf` icon: `<span class="icon-file-pdf"></span>`
- 
-You will then want to go back to your pul-icons and download the json file. Replace the json file in the [Google Drive folder](https://drive.google.com/drive/folders/0B7lJwwFLye5XaTNzdFAwRTEyNlk) with your updated version.
+10. You should be able to now use these icons in your HTML like this example of the `file-pdf` icon below.
 
-...
+### Example usage:
+
+```
+<span class="icon-file-pdf"></span>
+```
+

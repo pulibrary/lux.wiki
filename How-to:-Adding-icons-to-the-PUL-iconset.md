@@ -2,7 +2,7 @@
 Iconsets are currently located in a [Google Drive folder](https://drive.google.com/drive/folders/0B7lJwwFLye5XaTNzdFAwRTEyNlk).
 
 ## What is the PUL iconset?
-The PUL iconset is a subset of icons that we use across our sites. The PUL iconset is the [pul-icons.zip](https://drive.google.com/drive/folders/0B7lJwwFLye5XYUVxRVpsQndRWFU) archive. 
+The PUL iconset is a subset of icons that we use across our sites, making it easy be consistent and build components that work. 
 
 ## How do I add icons to our PUL iconset?
 _Note: Try to add icons from the Streamline iconset so that our icons have a consistent look and feel. If creating new icons, please attempt to make it look as if it is part of the same iconset._

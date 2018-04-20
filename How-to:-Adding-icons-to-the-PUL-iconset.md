@@ -11,8 +11,8 @@ _Note: Try to add icons from the Streamline iconset so that our icons have a con
 2. Create an account and login to the [Icomoon app](https://icomoon.io/app).
 3. Click "Import Icons" button at the top of the screen.
 4. Select `pul-icons.json` and import.
-5. Unzip the `Ultimate-Developer-Line-Version.zip` file and go to the `SVG EXPANDED` directory to find the icons you want to add.
-6. Import the icons you want to add to pul-icons via Icomoon. Click on pul-icons "hamburger" menu and select "Import to set" and select the icons you want to add.
+5. Unzip the `Ultimate-Developer-Line-Version.zip` file and go to the `SVG EXPANDED` directory to find the  icons you want to add. _Note: We recommend importing this directory (and any other sets) into [IconJar](https://geticonjar.com/) for local font browsing and management. There's a free 14-day trial. If you suspect you will need to add more items in the future, talk to your manager about obtaining a license._
+6. Drag and Drop each icon you want to add directly from IconJar into pul-icons via Icomoon. Click on pul-icons "hamburger" menu and select "Import to set" and select the icons you want to add.
 7. When you've done this, select all the PUL-icons and click "Generate Font" at the bottom of the screen.
 
 At this point the Streamline Line icons were not showing up. Something about strokes being ignored, and that it should use fills.

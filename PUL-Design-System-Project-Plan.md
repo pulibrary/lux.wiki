@@ -19,6 +19,7 @@ We will know we have succeeded if:
 
 # Artifacts
 * Online style guide.
+* Rails proof-of-concept app.
 
 # Challenges
 

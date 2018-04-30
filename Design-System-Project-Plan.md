@@ -8,7 +8,7 @@ The lack of a consistent approach to common presentation needs at PUL not only w
 We will know we have succeeded if:
 * We have consistent design and component implementations across all of our sites, no matter what tech stack.
 * It's harder to *NOT* use the Design System than it is to use it.
-* Documentation is always the latest code. (Living Documentation)
+* Documentation always represents the latest code. (Living Documentation)
 
 ## Milestones
 

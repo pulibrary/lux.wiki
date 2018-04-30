@@ -1,28 +1,28 @@
-# PUL Design System
 The PUL Design System is a set of organized tools, patterns, and practices that work as the foundation for PUL web and application development. It aims to increase consistency, improve accessibility, reduce design debt, and accelerate the design and development process. 
 
-## Problem Statement
+# Problem Statement
 The lack of a consistent approach to common presentation needs at PUL not only wastes valuable developer time, but it creates both technical and design debt that is hard to crawl out of. PUL Theme was developed a few years ago, which brought consistency to projects, but installation is not straightforward without more documentation, and it did not provide many interactive components. The Design System aims to improve the developer experience, by adding continuous integration, a full test suite, living documentation, and easy installation.
 
-## Goals
+# Goals
 We will know we have succeeded if:
 * We have consistent design and component implementations across all of our sites, no matter what tech stack.
 * It's harder to *NOT* use the Design System than it is to use it.
 * Documentation always represents the latest code. (Living Documentation)
 
-## Milestones
+# Milestones
 
-## Team Roster and Stakeholders
+# Team Roster and Stakeholders
 
-## Roles/Users
+# Roles/Users
 
-## Team Communication
+# Team Communication
 
-## Artifacts
+# Artifacts
+* Online style guide.
 
-## Challenges
+# Challenges
 
-### Bootstrap
+## Bootstrap
 One complication is that many projects use Bootstrap, a pattern and component library that is used heavily in the open source projects we work on. Bootstrap is popular for a reason. It's easy to include in projects, such as via a Ruby Gem, Drupal Module, or CDN. It allows developers to quickly present information in consistent and often accessible ways. We do not want to lose these features. However, there are several problems that Bootstrap presents that we aim to solve. 
 
 ### Painful Upgrades

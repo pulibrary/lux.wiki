@@ -5,10 +5,11 @@ The lack of a consistent approach to common presentation needs at PUL not only w
 
 # Goals
 We will know we have succeeded if:
-* We have consistent design and component implementations across all of our sites, no matter what tech stack.
+* Communicate consistent design and component implementations across all of our sites.
 * It's harder to *NOT* use the Design System than it is to use it.
 * Documentation always represents the latest code. (Living Documentation)
 * Ability to incrementally add components to Rails and Drupal views.
+* 
 
 # Milestones
 

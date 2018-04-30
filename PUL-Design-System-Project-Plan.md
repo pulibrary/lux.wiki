@@ -20,7 +20,8 @@ We will know we have succeeded if:
 # Team Communication
 
 # Artifacts
-* Online style guide.
+* [Interface Inventory](http://bradfrost.com/blog/post/interface-inventory/)
+* Online style guide, distributed via npm/github
 * Rails proof-of-concept app.
 
 # Challenges
@@ -28,8 +29,8 @@ We will know we have succeeded if:
 ## Design Authority
 The Design System should be informed by high level choices by the PUL Communications Office, such as the font and color. However, for expedience and domain expertise, the detail-level decisions should fall under the purview of the UX Design Team.
 
-## Rails
-We should consider making a complete break from Rails dependencies/views. This would allow the dev team to strengthen the underlying APIs so that decoupled front ends can be created ad hoc.
+## Integration with current Dev Process
+We should make sure that we produce wireframes and review them against the design system at the beginning of every project, to make sure we have all the components we need.
 
 ## Bootstrap
 One complication is that many projects use Bootstrap, a pattern and component library that is used heavily in the open source projects we work on. Bootstrap is popular for a reason. It's easy to include in projects, such as via a Ruby Gem, Drupal Module, or CDN. It allows developers to quickly present information in consistent and often accessible ways. We do not want to lose these features. However, there are several problems that Bootstrap presents that we aim to solve. 

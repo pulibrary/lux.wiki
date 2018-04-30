@@ -4,6 +4,24 @@ The PUL Design System is a set of organized tools, patterns, and practices that 
 ## Problem Statement
 The lack of a consistent approach to common presentation needs at PUL not only wastes valuable developer time, but it creates both technical and design debt that is hard to crawl out of. PUL Theme was developed a few years ago, which brought consistency to projects, but installation is not straightforward without more documentation, and it did not provide many interactive components. The Design System aims to improve the developer experience, by adding continuous integration, a full test suite, living documentation, and easy installation.
 
+## Goals
+We will know we have succeeded if:
+* We have consistent design and component implementations across all of our sites, no matter what tech stack.
+* It's harder to *NOT* use the Design System than it is to use it.
+* Documentation is always the latest code. (Living Documentation)
+
+## Milestones
+
+## Team Roster and Stakeholders
+
+## Roles/Users
+
+## Team Communication
+
+## Artifacts
+
+## Challenges
+
 ### Bootstrap
 One complication is that many projects use Bootstrap, a pattern and component library that is used heavily in the open source projects we work on. Bootstrap is popular for a reason. It's easy to include in projects, such as via a Ruby Gem, Drupal Module, or CDN. It allows developers to quickly present information in consistent and often accessible ways. We do not want to lose these features. However, there are several problems that Bootstrap presents that we aim to solve. 
 
@@ -18,21 +36,3 @@ Bootstrap is a pattern library, but does not have much to offer as a style guide
 
 ### Hard to Customize
 Finally, it's not trivial to customize one's look when Bootstrap is involved, and forget trying to upgrade.
-
-## Goals
-We will know we have succeeded if:
-* We have consistent design and component implementations across all of our sites, no matter what tech stack.
-* It's harder to *NOT* use the Design System than it is to use it.
-* Documentation is always the latest code. (Living Documentation)
-
-## Milestones
-
-## Team Roster and Stakeholders
-
-## Roles/Users
-
-## Challenges
-
-## Team Communication
-
-## Artifacts

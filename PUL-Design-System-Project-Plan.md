@@ -16,6 +16,7 @@ We will know we have succeeded if:
 # Team Roster and Stakeholders
 
 # Roles/Users
+Engineers/Developers, Designers, UX and Web Groups, Everyone else
 
 # Team Communication
 

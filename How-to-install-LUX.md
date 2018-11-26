@@ -81,7 +81,8 @@ If you _*are not using TurboLinks*_, replace what is in that file with the follo
 ```html
 import Vue from 'vue/dist/vue.esm'
 import system from 'lux-design-system'
-import 'lux-design-system/lib/system/system.css'
+import 'lux-design-system/dist/system/system.css'
+import 'lux-design-system/dist/system/tokens/tokens.scss'
 import store from '../store'
 
 Vue.use(system)
@@ -109,7 +110,7 @@ yarn add vue-turbolinks
 ```html
 import Vue from 'vue/dist/vue.esm'
 import system from 'lux-design-system'
-import 'lux-design-system/lib/system/system.css'
+import 'lux-design-system/dist/system/system.css'
 import TurbolinksAdapter from 'vue-turbolinks';
 
 Vue.use(system)

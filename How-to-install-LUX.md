@@ -76,7 +76,7 @@ If Webpacker installed correctly, you should be able to find this file: `app/jav
 
 #### Step 8
 
-You can use the tokens and styles in your own custom components and HTML by importing these separately. If you _*are not using TurboLinks*_, replace what is in that file with the following code:
+You can use the tokens in your own custom component styles by importing the `tokens.scss` file separately. You can also use the `system.css` throughout your app's HTML without issue. If you _*are not using TurboLinks*_, replace what is in that file with the following code:
 
 ```html
 import Vue from 'vue/dist/vue.esm'
